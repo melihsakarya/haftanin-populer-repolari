@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 9–15 Kasım 2026
+## Son bölüm — 16–22 Kasım 2026
 
 | # | Repo | Ne işe yarar | ⭐ toplam (+bu hafta) | Video |
 |---|---|---|---|---|
-| 1 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/sherlock-project--sherlock.md) | Kullanıcı adını 400+ sosyal ağda arar. | 112.799 (+10.412) | henüz yayında değil |
-| 2 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google--elephant-goldfish-model.md) | Spec'i fil yazar, japon balığı inceler. | 20.036 (+5.060) | henüz yayında değil |
-| 3 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vercel-labs--agent-browser.md) | Agent'lar için tarayıcı otomasyonu CLI'ı. | 51.801 (+4.217) | henüz yayında değil |
-| 4 | [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-deepmind--mujoco.md) | Robotik ve yapay zekâ için fizik motoru. | 18.127 (+1.922) | henüz yayında değil |
-| 5 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/backnotprop--plannotator.md) | Agent'ın planına ve diff'ine not düş. | 12.139 (+1.719) | henüz yayında değil |
-| 6 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vercel-labs--agent-desktop.md) | Agent'a masaüstü uygulamalarını kullandırır. | 24.407 (+4.719) | henüz yayında değil |
-| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/leonxlnx--taste-skill.md) | Agent'a tek tip olmayan site yaptırır. | 116.477 (+4.234) | henüz yayında değil |
-| 8 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/harry0703--moneyprinterturbo.md) | Konudan otomatik kısa video üretir. | 143.907 (+2.920) | henüz yayında değil |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/alibaba--open-code-review.md) | Git diff'ine satır satır yorum yazar. | 52.536 (+2.238) | henüz yayında değil |
-| 10 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/copilotkit--openbot.md) | Kendi sunucunda yapay zekâ iş arkadaşları. | 12.499 (+1.966) | henüz yayında değil |
+| 1 | [dream-num/univer](https://github.com/dream-num/univer) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/dream-num--univer.md) | Kendi ürününe gömülen Office SDK'i. | 31.307 (+6.436) | henüz yayında değil |
+| 2 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mvanhorn--last30days-skill.md) | Bir konuyu son 30 günde araştırır. | 72.854 (+4.731) | henüz yayında değil |
+| 3 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/kajisho5--ffmpeg-skill.md) | Coding agent'a yerel video editörü. | 9.811 (+3.748) | henüz yayında değil |
+| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ag-ui-protocol--ag-ui.md) | Agent'ı uygulamaya bağlayan açık protokol. | 21.229 (+3.620) | henüz yayında değil |
+| 5 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-labs-code--stitch-skills.md) | Google Stitch için agent skill'leri. | 11.979 (+2.683) | henüz yayında değil |
+| 6 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/tradermonty--claude-trading-skills.md) | Bireysel yatırımcı için Claude skill'leri. | 7.815 (+2.616) | henüz yayında değil |
+| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/chromedevtools--chrome-devtools-mcp.md) | Agent canlı Chrome'u yönetir ve inceler. | 58.878 (+2.268) | henüz yayında değil |
+| 8 | [affaan-m/ECC](https://github.com/affaan-m/ECC) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/affaan-m--ecc.md) | Coding agent'a hazır çalışma düzeni. | 309.088 (+5.444) | henüz yayında değil |
+| 9 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/jingyaogong--minimind.md) | Küçük bir dil modelini sıfırdan eğit. | 68.839 (+3.331) | henüz yayında değil |
+| 10 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/zhouxiaoka--autoclip.md) | Uzun videodan kısa video çıkarır. | 13.620 (+2.808) | henüz yayında değil |
 
-Yıldız sayıları 16 Kasım 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (haftalık liste).
+Yıldız sayıları 23 Kasım 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (haftalık liste).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W47 — 16–22 Kasım 2026](2026/W47.md) · 10 repo · henüz yayında değil
 - [2026-W46 — 9–15 Kasım 2026](2026/W46.md) · 10 repo · henüz yayında değil
 - [2026-W45 — 2–8 Kasım 2026](2026/W45.md) · 10 repo · [video](https://www.youtube.com/watch?v=AkiRwaGZDZA)
 - [Günün Reposu arşivi](gunun-reposu/2026-11.md)
