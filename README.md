@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 16–22 Kasım 2026
+## Son bölüm — 23–25 Kasım 2026 (Çarşamba)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+bu hafta) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
 |---|---|---|---|---|
-| 1 | [dream-num/univer](https://github.com/dream-num/univer) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/dream-num--univer.md) | Kendi ürününe gömülen Office SDK'i. | 31.307 (+6.436) | henüz yayında değil |
-| 2 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mvanhorn--last30days-skill.md) | Bir konuyu son 30 günde araştırır. | 72.854 (+4.731) | henüz yayında değil |
-| 3 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/kajisho5--ffmpeg-skill.md) | Coding agent'a yerel video editörü. | 9.811 (+3.748) | henüz yayında değil |
-| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ag-ui-protocol--ag-ui.md) | Agent'ı uygulamaya bağlayan açık protokol. | 21.229 (+3.620) | henüz yayında değil |
-| 5 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-labs-code--stitch-skills.md) | Google Stitch için agent skill'leri. | 11.979 (+2.683) | henüz yayında değil |
-| 6 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/tradermonty--claude-trading-skills.md) | Bireysel yatırımcı için Claude skill'leri. | 7.815 (+2.616) | henüz yayında değil |
-| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/chromedevtools--chrome-devtools-mcp.md) | Agent canlı Chrome'u yönetir ve inceler. | 58.878 (+2.268) | henüz yayında değil |
-| 8 | [affaan-m/ECC](https://github.com/affaan-m/ECC) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/affaan-m--ecc.md) | Coding agent'a hazır çalışma düzeni. | 309.088 (+5.444) | henüz yayında değil |
-| 9 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/jingyaogong--minimind.md) | Küçük bir dil modelini sıfırdan eğit. | 68.839 (+3.331) | henüz yayında değil |
-| 10 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/zhouxiaoka--autoclip.md) | Uzun videodan kısa video çıkarır. | 13.620 (+2.808) | henüz yayında değil |
+| 1 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/xiaoyouchr--ghost-downloader-3.md) | Tek uygulamada indirme yöneticisi. | 17.469 (+2.880) | henüz yayında değil |
+| 2 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/firecrawl--firecrawl.md) | Web sitesini agent için markdown'a çevirir. | 209.031 (+2.830) | henüz yayında değil |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/obra--superpowers.md) | Coding agent için geliştirme yöntemi. | 325.900 (+2.631) | henüz yayında değil |
+| 4 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/hkuds--cli-anything.md) | Her yazılıma agent'ın kullanacağı CLI. | 64.917 (+2.563) | henüz yayında değil |
+| 5 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/tracer-cloud--opensre.md) | Kırılan CI çalıştırmasını inceleyen agent. | 15.221 (+1.233) | henüz yayında değil |
+| 6 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openvinotoolkit--openvino.md) | Yapay zekâ modelini hızlandırıp çalıştırır. | 12.487 (+527) | henüz yayında değil |
+| 7 | [nginx/nginx](https://github.com/nginx/nginx) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nginx--nginx.md) | Web sunucusu, load balancer, reverse proxy. | 33.238 (+495) | henüz yayında değil |
+| 8 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/dietrichgebert--ponytail.md) | Agent'a az ve gerekli kod yazdıran skill. | 198.125 (+586) | henüz yayında değil |
+| 9 | [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/flashml-org--freevideo.md) | Video modelini kendi bilgisayarında çalıştır. | 4.909 (+285) | henüz yayında değil |
+| 10 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/rustdesk--rustdesk.md) | Açık kaynak uzak masaüstü uygulaması. | 131.307 (+269) | henüz yayında değil |
 
-Yıldız sayıları 23 Kasım 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (haftalık liste).
+Yıldız sayıları 25 Kasım 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W48-2 — 23–25 Kasım 2026 (Çarşamba)](2026/W48-2.md) · 10 repo · henüz yayında değil
 - [2026-W47 — 16–22 Kasım 2026](2026/W47.md) · 10 repo · henüz yayında değil
 - [2026-W46 — 9–15 Kasım 2026](2026/W46.md) · 10 repo · henüz yayında değil
 - [2026-W45 — 2–8 Kasım 2026](2026/W45.md) · 10 repo · [video](https://www.youtube.com/watch?v=AkiRwaGZDZA)
