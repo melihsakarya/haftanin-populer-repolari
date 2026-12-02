@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 25–27 Kasım 2026 (Cuma)
+## Son bölüm — 30 Kasım – 2 Aralık 2026 (Çarşamba)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
 |---|---|---|---|---|
-| 1 | [anomalyco/opencode](https://github.com/anomalyco/opencode) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/anomalyco--opencode.md) | Açık kaynak coding agent. | 229.437 (+249) | henüz yayında değil |
-| 2 | [earendil-works/pi](https://github.com/earendil-works/pi) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/earendil-works--pi.md) | Küçük, genişletilebilir agent harness'ı. | 124.108 (+213) | henüz yayında değil |
-| 3 | [microsoft/markitdown](https://github.com/microsoft/markitdown) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/microsoft--markitdown.md) | Dosya ve Office belgelerini markdown yapar. | 198.633 (+164) | henüz yayında değil |
-| 4 | [t8y2/dbx](https://github.com/t8y2/dbx) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/t8y2--dbx.md) | 100'den fazla veritabanı için istemci. | 31.573 (+117) | henüz yayında değil |
-| 5 | [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-research--paper-orchestra.md) | Araştırma makalesi yazan agent takımı. | 6.522 (+113) | henüz yayında değil |
-| 6 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/rtk-ai--rtk.md) | Agent'ın okuduğu komut çıktısını sıkıştırır. | 87.967 (+112) | henüz yayında değil |
-| 7 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/colbymchenry--codegraph.md) | Kod tabanının önceden çıkarılmış grafiği. | 78.805 (+99) | henüz yayında değil |
-| 8 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/getarcaneapp--arcane.md) | Docker'ı tarayıcıdan yöneten web arayüzü. | 10.587 (+95) | henüz yayında değil |
-| 9 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/fission-ai--openspec.md) | Coding agent'lar için Spec-Driven araç. | 75.824 (+90) | henüz yayında değil |
-| 10 | [hieunc229/mailflare](https://github.com/hieunc229/mailflare) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/hieunc229--mailflare.md) | Kendi alan adınla e-posta, takvim, dosya. | 7.753 (+84) | henüz yayında değil |
+| 1 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vxcontrol--pentagi.md) | Sızma testi yapan multi-agent sistemi. | 35.451 (+85) | henüz yayında değil |
+| 2 | [egoist/mygo](https://github.com/egoist/mygo) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/egoist--mygo.md) | Go ile masaüstü uygulaması. | 7.345 (+79) | henüz yayında değil |
+| 3 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/agentscope-ai--agentscope.md) | Python ile agent framework'ü. | 37.015 (+77) | henüz yayında değil |
+| 4 | [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nyllon-software--signudoc.md) | Kendi hesabında çalışan e-imza uygulaması. | 3.928 (+58) | henüz yayında değil |
+| 5 | [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/datazip-inc--olake-go.md) | Veritabanından Apache Iceberg'e kopyalama. | 2.538 (+56) | henüz yayında değil |
+| 6 | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/michael-denyer--pstack-claude.md) | Cursor skill setinin agent'lara uyarlaması. | 5.108 (+50) | henüz yayında değil |
+| 7 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/opensandbox-group--opensandbox.md) | Agent'lar için yalıtılmış çalışma ortamı. | 18.088 (+49) | henüz yayında değil |
+| 8 | [appwrite/appwrite](https://github.com/appwrite/appwrite) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/appwrite--appwrite.md) | Açık kaynak backend platformu. | 58.732 (+46) | henüz yayında değil |
+| 9 | [louis-e/arnis](https://github.com/louis-e/arnis) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/louis-e--arnis.md) | Gerçek dünyayı Minecraft'a çevirir. | 18.963 (+38) | henüz yayında değil |
+| 10 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/perspective-dev--perspective.md) | Büyük ve akan veri için tablo ve grafik. | 11.935 (+31) | henüz yayında değil |
 
-Yıldız sayıları 27 Kasım 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 2 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba)](2026/W49-2.md) · 10 repo · henüz yayında değil
 - [2026-W48-3 — 25–27 Kasım 2026 (Cuma)](2026/W48-3.md) · 10 repo · henüz yayında değil
 - [2026-W48-2 — 23–25 Kasım 2026 (Çarşamba)](2026/W48-2.md) · 10 repo · henüz yayında değil
 - [2026-W48 — 23–29 Kasım 2026](2026/W48.md) · 10 repo · henüz yayında değil
