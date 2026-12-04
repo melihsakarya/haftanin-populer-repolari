@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 30 Kasım – 2 Aralık 2026 (Çarşamba)
+## Son bölüm — 2–4 Aralık 2026 (Cuma)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
 |---|---|---|---|---|
-| 1 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vxcontrol--pentagi.md) | Sızma testi yapan multi-agent sistemi. | 35.451 (+85) | henüz yayında değil |
-| 2 | [egoist/mygo](https://github.com/egoist/mygo) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/egoist--mygo.md) | Go ile masaüstü uygulaması. | 7.345 (+79) | henüz yayında değil |
-| 3 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/agentscope-ai--agentscope.md) | Python ile agent framework'ü. | 37.015 (+77) | henüz yayında değil |
-| 4 | [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nyllon-software--signudoc.md) | Kendi hesabında çalışan e-imza uygulaması. | 3.928 (+58) | henüz yayında değil |
-| 5 | [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/datazip-inc--olake-go.md) | Veritabanından Apache Iceberg'e kopyalama. | 2.538 (+56) | henüz yayında değil |
-| 6 | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/michael-denyer--pstack-claude.md) | Cursor skill setinin agent'lara uyarlaması. | 5.108 (+50) | henüz yayında değil |
-| 7 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/opensandbox-group--opensandbox.md) | Agent'lar için yalıtılmış çalışma ortamı. | 18.088 (+49) | henüz yayında değil |
-| 8 | [appwrite/appwrite](https://github.com/appwrite/appwrite) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/appwrite--appwrite.md) | Açık kaynak backend platformu. | 58.732 (+46) | henüz yayında değil |
-| 9 | [louis-e/arnis](https://github.com/louis-e/arnis) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/louis-e--arnis.md) | Gerçek dünyayı Minecraft'a çevirir. | 18.963 (+38) | henüz yayında değil |
-| 10 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/perspective-dev--perspective.md) | Büyük ve akan veri için tablo ve grafik. | 11.935 (+31) | henüz yayında değil |
+| 1 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openai--codex-plugin-cc.md) | Claude Code içinden Codex'e kod incelemesi. | 35.679 (+46) | henüz yayında değil |
+| 2 | [wshobson/agents](https://github.com/wshobson/agents) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/wshobson--agents.md) | Plugin, agent ve skill koleksiyonu. | 43.197 (+39) | henüz yayında değil |
+| 3 | [pola-rs/polars](https://github.com/pola-rs/polars) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/pola-rs--polars.md) | DataFrame ve SQL için hızlı sorgu motoru. | 40.701 (+37) | henüz yayında değil |
+| 4 | [gastownhall/beads](https://github.com/gastownhall/beads) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/gastownhall--beads.md) | Kodlama agent'ları için kalıcı hafıza. | 29.365 (+36) | henüz yayında değil |
+| 5 | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/swe-agent--mini-swe-agent.md) | Yaklaşık 100 satırlık kodlama agent'ı. | 10.292 (+35) | henüz yayında değil |
+| 6 | [oxc-project/tsrs](https://github.com/oxc-project/tsrs) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/oxc-project--tsrs.md) | TypeScript 7 tip denetleyicisi, Rust ile. | 3.582 (+30) | henüz yayında değil |
+| 7 | [tianma-if/edgeever](https://github.com/tianma-if/edgeever) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/tianma-if--edgeever.md) | Açık kaynak not ve bilgi bankası. | 3.942 (+27) | henüz yayında değil |
+| 8 | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/awslabs--cli-agent-orchestrator.md) | Kodlama agent'larını birlikte çalıştırır. | 1.866 (+26) | henüz yayında değil |
+| 9 | [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/samuelgursky--davinci-resolve-mcp.md) | Yapay zekâ ile DaVinci Resolve'u yönet. | 4.582 (+26) | henüz yayında değil |
+| 10 | [nats-io/nats-server](https://github.com/nats-io/nats-server) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nats-io--nats-server.md) | Servisler ve cihazlar arası mesajlaşma. | 21.312 (+26) | henüz yayında değil |
 
-Yıldız sayıları 2 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 4 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W49-3 — 2–4 Aralık 2026 (Cuma)](2026/W49-3.md) · 10 repo · henüz yayında değil
 - [2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba)](2026/W49-2.md) · 10 repo · henüz yayında değil
 - [2026-W48-3 — 25–27 Kasım 2026 (Cuma)](2026/W48-3.md) · 10 repo · henüz yayında değil
 - [2026-W48-2 — 23–25 Kasım 2026 (Çarşamba)](2026/W48-2.md) · 10 repo · henüz yayında değil
