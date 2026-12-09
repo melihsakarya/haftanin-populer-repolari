@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 2–4 Aralık 2026 (Cuma)
+## Son bölüm — 7–9 Aralık 2026 (Çarşamba)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
 |---|---|---|---|---|
-| 1 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openai--codex-plugin-cc.md) | Claude Code içinden Codex'e kod incelemesi. | 35.679 (+46) | henüz yayında değil |
-| 2 | [wshobson/agents](https://github.com/wshobson/agents) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/wshobson--agents.md) | Plugin, agent ve skill koleksiyonu. | 43.197 (+39) | henüz yayında değil |
-| 3 | [pola-rs/polars](https://github.com/pola-rs/polars) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/pola-rs--polars.md) | DataFrame ve SQL için hızlı sorgu motoru. | 40.701 (+37) | henüz yayında değil |
-| 4 | [gastownhall/beads](https://github.com/gastownhall/beads) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/gastownhall--beads.md) | Kodlama agent'ları için kalıcı hafıza. | 29.365 (+36) | henüz yayında değil |
-| 5 | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/swe-agent--mini-swe-agent.md) | Yaklaşık 100 satırlık kodlama agent'ı. | 10.292 (+35) | henüz yayında değil |
-| 6 | [oxc-project/tsrs](https://github.com/oxc-project/tsrs) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/oxc-project--tsrs.md) | TypeScript 7 tip denetleyicisi, Rust ile. | 3.582 (+30) | henüz yayında değil |
-| 7 | [tianma-if/edgeever](https://github.com/tianma-if/edgeever) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/tianma-if--edgeever.md) | Açık kaynak not ve bilgi bankası. | 3.942 (+27) | henüz yayında değil |
-| 8 | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/awslabs--cli-agent-orchestrator.md) | Kodlama agent'larını birlikte çalıştırır. | 1.866 (+26) | henüz yayında değil |
-| 9 | [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/samuelgursky--davinci-resolve-mcp.md) | Yapay zekâ ile DaVinci Resolve'u yönet. | 4.582 (+26) | henüz yayında değil |
-| 10 | [nats-io/nats-server](https://github.com/nats-io/nats-server) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nats-io--nats-server.md) | Servisler ve cihazlar arası mesajlaşma. | 21.312 (+26) | henüz yayında değil |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/magnitudedev--magnitude.md) | Büyük açık modeller sıradan bilgisayarda. | 13.293 (+2.435) | henüz yayında değil |
+| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/bittersecurity--decepticon.md) | Kendi başına çalışan kırmızı takım agent'ı. | 9.259 (+1.471) | henüz yayında değil |
+| 3 | [jundot/omlx](https://github.com/jundot/omlx) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/jundot--omlx.md) | Apple Silicon Mac için yerel model sunucusu. | 25.177 (+611) | henüz yayında değil |
+| 4 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/arnasdon--wacrm.md) | WhatsApp için kendi sunucunda CRM. | 3.940 (+357) | henüz yayında değil |
+| 5 | [flectar/mail](https://github.com/flectar/mail) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/flectar--mail.md) | Rust ile yazılmış hafif e-posta uygulaması. | 3.574 (+270) | henüz yayında değil |
+| 6 | [grafana/loki](https://github.com/grafana/loki) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/grafana--loki.md) | Prometheus gibi, ama loglar için. | 29.549 (+29) | henüz yayında değil |
+| 7 | [goharbor/harbor](https://github.com/goharbor/harbor) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/goharbor--harbor.md) | Kendi container kayıt merkezin. | 30.056 (+24) | henüz yayında değil |
+| 8 | [helm/helm](https://github.com/helm/helm) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/helm--helm.md) | Kubernetes'in paket yöneticisi. | 30.753 (+23) | henüz yayında değil |
+| 9 | [fluxcd/flux2](https://github.com/fluxcd/flux2) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/fluxcd--flux2.md) | Kubernetes için GitOps. | 8.721 (+13) | henüz yayında değil |
+| 10 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/langbot-app--langbot.md) | Sohbet uygulamaları için yapay zekâ botu. | 20.131 (+282) | henüz yayında değil |
 
-Yıldız sayıları 4 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 9 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W50-2 — 7–9 Aralık 2026 (Çarşamba)](2026/W50-2.md) · 10 repo · henüz yayında değil
 - [2026-W49-3 — 2–4 Aralık 2026 (Cuma)](2026/W49-3.md) · 10 repo · henüz yayında değil
 - [2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba)](2026/W49-2.md) · 10 repo · henüz yayında değil
 - [2026-W49 — 30 Kasım – 6 Aralık 2026](2026/W49.md) · 10 repo · henüz yayında değil
