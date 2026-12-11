@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 7–9 Aralık 2026 (Çarşamba)
+## Son bölüm — 9–11 Aralık 2026 (Cuma)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
 |---|---|---|---|---|
-| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/magnitudedev--magnitude.md) | Büyük açık modeller sıradan bilgisayarda. | 13.293 (+2.435) | henüz yayında değil |
-| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/bittersecurity--decepticon.md) | Kendi başına çalışan kırmızı takım agent'ı. | 9.259 (+1.471) | henüz yayında değil |
-| 3 | [jundot/omlx](https://github.com/jundot/omlx) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/jundot--omlx.md) | Apple Silicon Mac için yerel model sunucusu. | 25.177 (+611) | henüz yayında değil |
-| 4 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/arnasdon--wacrm.md) | WhatsApp için kendi sunucunda CRM. | 3.940 (+357) | henüz yayında değil |
-| 5 | [flectar/mail](https://github.com/flectar/mail) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/flectar--mail.md) | Rust ile yazılmış hafif e-posta uygulaması. | 3.574 (+270) | henüz yayında değil |
-| 6 | [grafana/loki](https://github.com/grafana/loki) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/grafana--loki.md) | Prometheus gibi, ama loglar için. | 29.549 (+29) | henüz yayında değil |
-| 7 | [goharbor/harbor](https://github.com/goharbor/harbor) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/goharbor--harbor.md) | Kendi container kayıt merkezin. | 30.056 (+24) | henüz yayında değil |
-| 8 | [helm/helm](https://github.com/helm/helm) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/helm--helm.md) | Kubernetes'in paket yöneticisi. | 30.753 (+23) | henüz yayında değil |
-| 9 | [fluxcd/flux2](https://github.com/fluxcd/flux2) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/fluxcd--flux2.md) | Kubernetes için GitOps. | 8.721 (+13) | henüz yayında değil |
-| 10 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/langbot-app--langbot.md) | Sohbet uygulamaları için yapay zekâ botu. | 20.131 (+282) | henüz yayında değil |
+| 1 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ethanplusai--sellbird.md) | Müşteri adayını bulur, e-postayı yazar. | 10.361 (+264) | henüz yayında değil |
+| 2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/koala73--worldmonitor.md) | Dünyadaki olayları tek haritada gösterir. | 92.365 (+239) | henüz yayında değil |
+| 3 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/forcedotcom--sf-skills.md) | Agent'ına Salesforce geliştirmeyi öğretir. | 1.376 (+6) | henüz yayında değil |
+| 4 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/graphify-labs--graphify.md) | Projeni agent için haritaya çevirir. | 159.567 (+453) | henüz yayında değil |
+| 5 | [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ahmedkhaleel2004--gitdiagram.md) | Reponun mimarisini diyagrama çevirir. | 19.744 (+163) | henüz yayında değil |
+| 6 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/shubhamsaboo--awesome-llm-apps.md) | 100'den fazla hazır yapay zekâ uygulaması. | 147.580 (+123) | henüz yayında değil |
+| 7 | [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/bookorbit--bookorbit.md) | Kendi sunucunda kitap ve sesli kitap arşivi. | 7.485 (+120) | henüz yayında değil |
+| 8 | [google/artemis](https://github.com/google/artemis) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google--artemis.md) | Yapay zekâ gerçek Android telefonu kullanır. | 18.911 (+109) | henüz yayında değil |
+| 9 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/majidmanzarpour--threejs-game-skills.md) | Claude Code'a üç boyutlu oyun yaptırır. | 3.643 (+77) | henüz yayında değil |
+| 10 | [bex-co/bex](https://github.com/bex-co/bex) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/bex-co--bex.md) | Render'ın açık kaynak karşılığı. | 1.954 (+77) | henüz yayında değil |
 
-Yıldız sayıları 9 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 11 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W50-3 — 9–11 Aralık 2026 (Cuma)](2026/W50-3.md) · 10 repo · henüz yayında değil
 - [2026-W50-2 — 7–9 Aralık 2026 (Çarşamba)](2026/W50-2.md) · 10 repo · henüz yayında değil
 - [2026-W49-3 — 2–4 Aralık 2026 (Cuma)](2026/W49-3.md) · 10 repo · henüz yayında değil
 - [2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba)](2026/W49-2.md) · 10 repo · henüz yayında değil
