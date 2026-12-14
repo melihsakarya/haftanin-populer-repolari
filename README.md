@@ -42,6 +42,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 - [2026-W50-3 — 9–11 Aralık 2026 (Cuma)](2026/W50-3.md) · 10 repo · henüz yayında değil
 - [2026-W50-2 — 7–9 Aralık 2026 (Çarşamba)](2026/W50-2.md) · 10 repo · henüz yayında değil
+- [2026-W50 — 7–13 Aralık 2026](2026/W50.md) · 10 repo · henüz yayında değil
 - [2026-W49-3 — 2–4 Aralık 2026 (Cuma)](2026/W49-3.md) · 10 repo · henüz yayında değil
 - [2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba)](2026/W49-2.md) · 10 repo · henüz yayında değil
 - [2026-W49 — 30 Kasım – 6 Aralık 2026](2026/W49.md) · 10 repo · henüz yayında değil
