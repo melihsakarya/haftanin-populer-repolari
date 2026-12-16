@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 9–11 Aralık 2026 (Cuma)
+## Son bölüm — 14–16 Aralık 2026 (Çarşamba)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
 |---|---|---|---|---|
-| 1 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ethanplusai--sellbird.md) | Müşteri adayını bulur, e-postayı yazar. | 10.361 (+264) | henüz yayında değil |
-| 2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/koala73--worldmonitor.md) | Dünyadaki olayları tek haritada gösterir. | 92.365 (+239) | henüz yayında değil |
-| 3 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/forcedotcom--sf-skills.md) | Agent'ına Salesforce geliştirmeyi öğretir. | 1.376 (+6) | henüz yayında değil |
-| 4 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/graphify-labs--graphify.md) | Projeni agent için haritaya çevirir. | 159.567 (+453) | henüz yayında değil |
-| 5 | [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ahmedkhaleel2004--gitdiagram.md) | Reponun mimarisini diyagrama çevirir. | 19.744 (+163) | henüz yayında değil |
-| 6 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/shubhamsaboo--awesome-llm-apps.md) | 100'den fazla hazır yapay zekâ uygulaması. | 147.580 (+123) | henüz yayında değil |
-| 7 | [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/bookorbit--bookorbit.md) | Kendi sunucunda kitap ve sesli kitap arşivi. | 7.485 (+120) | henüz yayında değil |
-| 8 | [google/artemis](https://github.com/google/artemis) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google--artemis.md) | Yapay zekâ gerçek Android telefonu kullanır. | 18.911 (+109) | henüz yayında değil |
-| 9 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/majidmanzarpour--threejs-game-skills.md) | Claude Code'a üç boyutlu oyun yaptırır. | 3.643 (+77) | henüz yayında değil |
-| 10 | [bex-co/bex](https://github.com/bex-co/bex) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/bex-co--bex.md) | Render'ın açık kaynak karşılığı. | 1.954 (+77) | henüz yayında değil |
+| 1 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/danieldaeschle--rusty-teams.md) | Microsoft Teams için yerel masaüstü istemcisi. | 1.940 (+621) | henüz yayında değil |
+| 2 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/genymobile--scrcpy.md) | Android ekranını bilgisayara yansıtır. | 158.208 (+174) | henüz yayında değil |
+| 3 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/shiyu-coder--kronos.md) | Borsa mum grafikleri için temel model. | 49.483 (+143) | henüz yayında değil |
+| 4 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openai--openai-cookbook.md) | OpenAI API için örnek kod ve rehberler. | 78.346 (+61) | henüz yayında değil |
+| 5 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mervinpraison--praisonai.md) | Agent takımları için Python framework'ü. | 10.497 (+31) | henüz yayında değil |
+| 6 | [openai/codex](https://github.com/openai/codex) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openai--codex.md) | Terminalde çalışan coding agent. | 138.683 (+193) | henüz yayında değil |
+| 7 | [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/agnesai-labs--agnes-harness.md) | Şirket içi agent kurulumları için harness. | 4.595 (+172) | henüz yayında değil |
+| 8 | [cjpais/Handy](https://github.com/cjpais/Handy) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/cjpais--handy.md) | Konuşmayı yazıya çeviren masaüstü uygulaması. | 42.758 (+159) | henüz yayında değil |
+| 9 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/beenuar--aisoc.md) | Kendi sunucunda güvenlik operasyon merkezi. | 9.010 (+153) | henüz yayında değil |
+| 10 | [motiondivision/motion](https://github.com/motiondivision/motion) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/motiondivision--motion.md) | React, JavaScript ve Vue için animasyon. | 36.691 (+128) | henüz yayında değil |
 
-Yıldız sayıları 11 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 16 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W51-2 — 14–16 Aralık 2026 (Çarşamba)](2026/W51-2.md) · 10 repo · henüz yayında değil
 - [2026-W50-3 — 9–11 Aralık 2026 (Cuma)](2026/W50-3.md) · 10 repo · henüz yayında değil
 - [2026-W50-2 — 7–9 Aralık 2026 (Çarşamba)](2026/W50-2.md) · 10 repo · henüz yayında değil
 - [2026-W50 — 7–13 Aralık 2026](2026/W50.md) · 10 repo · henüz yayında değil
