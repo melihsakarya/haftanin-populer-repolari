@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 14–16 Aralık 2026 (Çarşamba)
+## Son bölüm — 16–18 Aralık 2026 (Cuma)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
 |---|---|---|---|---|
-| 1 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/danieldaeschle--rusty-teams.md) | Microsoft Teams için yerel masaüstü istemcisi. | 1.940 (+621) | henüz yayında değil |
-| 2 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/genymobile--scrcpy.md) | Android ekranını bilgisayara yansıtır. | 158.208 (+174) | henüz yayında değil |
-| 3 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/shiyu-coder--kronos.md) | Borsa mum grafikleri için temel model. | 49.483 (+143) | henüz yayında değil |
-| 4 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openai--openai-cookbook.md) | OpenAI API için örnek kod ve rehberler. | 78.346 (+61) | henüz yayında değil |
-| 5 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mervinpraison--praisonai.md) | Agent takımları için Python framework'ü. | 10.497 (+31) | henüz yayında değil |
-| 6 | [openai/codex](https://github.com/openai/codex) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openai--codex.md) | Terminalde çalışan coding agent. | 138.683 (+193) | henüz yayında değil |
-| 7 | [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/agnesai-labs--agnes-harness.md) | Şirket içi agent kurulumları için harness. | 4.595 (+172) | henüz yayında değil |
-| 8 | [cjpais/Handy](https://github.com/cjpais/Handy) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/cjpais--handy.md) | Konuşmayı yazıya çeviren masaüstü uygulaması. | 42.758 (+159) | henüz yayında değil |
-| 9 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/beenuar--aisoc.md) | Kendi sunucunda güvenlik operasyon merkezi. | 9.010 (+153) | henüz yayında değil |
-| 10 | [motiondivision/motion](https://github.com/motiondivision/motion) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/motiondivision--motion.md) | React, JavaScript ve Vue için animasyon. | 36.691 (+128) | henüz yayında değil |
+| 1 | [Zaneris/passenger](https://github.com/Zaneris/passenger) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/zaneris--passenger.md) | C# ve .NET için ücretsiz IDE. | 2.181 (+909) | henüz yayında değil |
+| 2 | [gofiber/fiber](https://github.com/gofiber/fiber) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/gofiber--fiber.md) | Go için Express benzeri web framework'ü. | 41.001 (+418) | henüz yayında değil |
+| 3 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-gemini--gemini-skills.md) | Gemini API için agent skill'leri. | 6.052 (+265) | henüz yayında değil |
+| 4 | [commaai/openpilot](https://github.com/commaai/openpilot) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/commaai--openpilot.md) | Arabanın sürüş destek sistemini geliştirir. | 65.402 (+218) | henüz yayında değil |
+| 5 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/jamwithai--production-agentic-rag-course.md) | Adım adım RAG sistemi kurduran ücretsiz kurs. | 11.158 (+173) | henüz yayında değil |
+| 6 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/leonxlnx--cinetic.md) | Coding agent'ına tanıtım filmi yaptıran skill. | 3.062 (+812) | henüz yayında değil |
+| 7 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/yikart--aitoearn.md) | İçerik üreten ve paylaşan yapay zekâ agent'ı. | 29.978 (+321) | henüz yayında değil |
+| 8 | [truefoundry/trueforge](https://github.com/truefoundry/trueforge) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/truefoundry--trueforge.md) | Modeli çalışan bir agent'a çeviren harness. | 7.238 (+279) | henüz yayında değil |
+| 9 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/anthropics--knowledge-work-plugins.md) | Claude'u iş rolüne göre uzman yapan plugin'ler. | 38.390 (+78) | henüz yayında değil |
+| 10 | [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/poteto--hiring-without-whiteboards.md) | Tahtada bilmece sormayan şirketler listesi. | 54.375 (+70) | henüz yayında değil |
 
-Yıldız sayıları 16 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 18 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W51-3 — 16–18 Aralık 2026 (Cuma)](2026/W51-3.md) · 10 repo · henüz yayında değil
 - [2026-W51-2 — 14–16 Aralık 2026 (Çarşamba)](2026/W51-2.md) · 10 repo · henüz yayında değil
 - [2026-W50-3 — 9–11 Aralık 2026 (Cuma)](2026/W50-3.md) · 10 repo · henüz yayında değil
 - [2026-W50-2 — 7–9 Aralık 2026 (Çarşamba)](2026/W50-2.md) · 10 repo · henüz yayında değil
