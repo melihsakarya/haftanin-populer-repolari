@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 16–18 Aralık 2026 (Cuma)
+## Son bölüm — 21–23 Aralık 2026 (Çarşamba)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
 |---|---|---|---|---|
-| 1 | [Zaneris/passenger](https://github.com/Zaneris/passenger) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/zaneris--passenger.md) | C# ve .NET için ücretsiz IDE. | 2.181 (+909) | henüz yayında değil |
-| 2 | [gofiber/fiber](https://github.com/gofiber/fiber) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/gofiber--fiber.md) | Go için Express benzeri web framework'ü. | 41.001 (+418) | henüz yayında değil |
-| 3 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-gemini--gemini-skills.md) | Gemini API için agent skill'leri. | 6.052 (+265) | henüz yayında değil |
-| 4 | [commaai/openpilot](https://github.com/commaai/openpilot) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/commaai--openpilot.md) | Arabanın sürüş destek sistemini geliştirir. | 65.402 (+218) | henüz yayında değil |
-| 5 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/jamwithai--production-agentic-rag-course.md) | Adım adım RAG sistemi kurduran ücretsiz kurs. | 11.158 (+173) | henüz yayında değil |
-| 6 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/leonxlnx--cinetic.md) | Coding agent'ına tanıtım filmi yaptıran skill. | 3.062 (+812) | henüz yayında değil |
-| 7 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/yikart--aitoearn.md) | İçerik üreten ve paylaşan yapay zekâ agent'ı. | 29.978 (+321) | henüz yayında değil |
-| 8 | [truefoundry/trueforge](https://github.com/truefoundry/trueforge) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/truefoundry--trueforge.md) | Modeli çalışan bir agent'a çeviren harness. | 7.238 (+279) | henüz yayında değil |
-| 9 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/anthropics--knowledge-work-plugins.md) | Claude'u iş rolüne göre uzman yapan plugin'ler. | 38.390 (+78) | henüz yayında değil |
-| 10 | [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/poteto--hiring-without-whiteboards.md) | Tahtada bilmece sormayan şirketler listesi. | 54.375 (+70) | henüz yayında değil |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nvidia--noca.md) | Agent bilgisayarı fare ve klavyeyle kullanır. | 9.269 (+2.518) | henüz yayında değil |
+| 2 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/sickn33--agentic-awesome-skills.md) | Coding agent'lar için 3.913'ten fazla skill. | 54.295 (+2.194) | henüz yayında değil |
+| 3 | [MengTo/Skills](https://github.com/MengTo/Skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mengto--skills.md) | Tasarım, Three.js ve oyun için agent skill'leri. | 13.259 (+1.425) | henüz yayında değil |
+| 4 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/deepseek-ai--3fs.md) | Yapay zekâ için dağıtık dosya sistemi. | 12.233 (+964) | henüz yayında değil |
+| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/1jehuang--jcode.md) | Rust ile yazılmış coding agent harness'ı. | 23.789 (+960) | henüz yayında değil |
+| 6 | [immich-app/immich](https://github.com/immich-app/immich) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/immich-app--immich.md) | Fotoğraf ve videolar için kendi sunucun. | 123.646 (+682) | henüz yayında değil |
+| 7 | [google/skills](https://github.com/google/skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google--skills.md) | Google ürünleri için resmî agent skill'leri. | 26.801 (+117) | henüz yayında değil |
+| 8 | [scenario-labs/skills](https://github.com/scenario-labs/skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/scenario-labs--skills.md) | Agent'a görsel, video, ses ve 3B ürettirir. | 5.979 (+115) | henüz yayında değil |
+| 9 | [vitejs/vite](https://github.com/vitejs/vite) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vitejs--vite.md) | Web projeleri için build aracı. | 84.847 (+42) | henüz yayında değil |
+| 10 | [twbs/bootstrap](https://github.com/twbs/bootstrap) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/twbs--bootstrap.md) | Telefona uyumlu sayfalar için hazır bileşenler. | 175.458 (+22) | henüz yayında değil |
 
-Yıldız sayıları 18 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 23 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W52-2 — 21–23 Aralık 2026 (Çarşamba)](2026/W52-2.md) · 10 repo · henüz yayında değil
 - [2026-W51-3 — 16–18 Aralık 2026 (Cuma)](2026/W51-3.md) · 10 repo · henüz yayında değil
 - [2026-W51-2 — 14–16 Aralık 2026 (Çarşamba)](2026/W51-2.md) · 10 repo · henüz yayında değil
 - [2026-W51 — 14–20 Aralık 2026](2026/W51.md) · 10 repo · henüz yayında değil
