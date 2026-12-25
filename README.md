@@ -4,22 +4,22 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 21–23 Aralık 2026 (Çarşamba)
+## Son bölüm — 23–25 Aralık 2026 (Cuma)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
 |---|---|---|---|---|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nvidia--noca.md) | Agent bilgisayarı fare ve klavyeyle kullanır. | 9.269 (+2.518) | henüz yayında değil |
-| 2 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/sickn33--agentic-awesome-skills.md) | Coding agent'lar için 3.913'ten fazla skill. | 54.295 (+2.194) | henüz yayında değil |
-| 3 | [MengTo/Skills](https://github.com/MengTo/Skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mengto--skills.md) | Tasarım, Three.js ve oyun için agent skill'leri. | 13.259 (+1.425) | henüz yayında değil |
-| 4 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/deepseek-ai--3fs.md) | Yapay zekâ için dağıtık dosya sistemi. | 12.233 (+964) | henüz yayında değil |
-| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/1jehuang--jcode.md) | Rust ile yazılmış coding agent harness'ı. | 23.789 (+960) | henüz yayında değil |
-| 6 | [immich-app/immich](https://github.com/immich-app/immich) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/immich-app--immich.md) | Fotoğraf ve videolar için kendi sunucun. | 123.646 (+682) | henüz yayında değil |
-| 7 | [google/skills](https://github.com/google/skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google--skills.md) | Google ürünleri için resmî agent skill'leri. | 26.801 (+117) | henüz yayında değil |
-| 8 | [scenario-labs/skills](https://github.com/scenario-labs/skills) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/scenario-labs--skills.md) | Agent'a görsel, video, ses ve 3B ürettirir. | 5.979 (+115) | henüz yayında değil |
-| 9 | [vitejs/vite](https://github.com/vitejs/vite) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vitejs--vite.md) | Web projeleri için build aracı. | 84.847 (+42) | henüz yayında değil |
-| 10 | [twbs/bootstrap](https://github.com/twbs/bootstrap) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/twbs--bootstrap.md) | Telefona uyumlu sayfalar için hazır bileşenler. | 175.458 (+22) | henüz yayında değil |
+| 1 | [google-gemini/demolab](https://github.com/google-gemini/demolab) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-gemini--demolab.md) | Agent'ına araştırma ve web tasarımı öğretir. | 9.497 (+560) | henüz yayında değil |
+| 2 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/anthropics--sandbox-runtime.md) | Agent'ın dosya ve ağ erişimini sınırlar. | 8.425 (+435) | henüz yayında değil |
+| 3 | [pydantic/monty](https://github.com/pydantic/monty) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/pydantic--monty.md) | Yapay zekânın yazdığı Python'u çalıştırır. | 9.897 (+118) | henüz yayında değil |
+| 4 | [vllm-project/vllm](https://github.com/vllm-project/vllm) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vllm-project--vllm.md) | Dil modellerini kendi sunucunda sunar. | 99.543 (+55) | henüz yayında değil |
+| 5 | [golang/go](https://github.com/golang/go) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/golang--go.md) | Basit ve hızlı derlenen programlama dili. | 138.522 (+45) | henüz yayında değil |
+| 6 | [pydantic/pydantic](https://github.com/pydantic/pydantic) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/pydantic--pydantic.md) | Python'da gelen veriyi denetler. | 30.432 (+34) | henüz yayında değil |
+| 7 | [keycloak/keycloak](https://github.com/keycloak/keycloak) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/keycloak--keycloak.md) | Uygulamana hazır giriş sistemi ekler. | 38.730 (+23) | henüz yayında değil |
+| 8 | [apache/kafka](https://github.com/apache/kafka) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/apache--kafka.md) | Uygulamalar arasında olay akışı taşır. | 34.533 (+17) | henüz yayında değil |
+| 9 | [electron/electron](https://github.com/electron/electron) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/electron--electron.md) | Web koduyla masaüstü uygulaması yazdırır. | 124.619 (+17) | henüz yayında değil |
+| 10 | [mlflow/mlflow](https://github.com/mlflow/mlflow) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mlflow--mlflow.md) | Yapay zekâ uygulamanın her adımını kaydeder. | 30.071 (+14) | henüz yayında değil |
 
-Yıldız sayıları 23 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 25 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -40,6 +40,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
+- [2026-W52-3 — 23–25 Aralık 2026 (Cuma)](2026/W52-3.md) · 10 repo · henüz yayında değil
 - [2026-W52-2 — 21–23 Aralık 2026 (Çarşamba)](2026/W52-2.md) · 10 repo · henüz yayında değil
 - [2026-W51-3 — 16–18 Aralık 2026 (Cuma)](2026/W51-3.md) · 10 repo · henüz yayında değil
 - [2026-W51-2 — 14–16 Aralık 2026 (Çarşamba)](2026/W51-2.md) · 10 repo · henüz yayında değil
