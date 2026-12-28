@@ -4,22 +4,24 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 23–25 Aralık 2026 (Cuma)
+## Son bölüm — 21–27 Aralık 2026
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
+[![Son bölümün videosu](https://i.ytimg.com/vi/6VXiO5Xqcy4/hqdefault.jpg)](https://www.youtube.com/watch?v=6VXiO5Xqcy4)
+
+| # | Repo | Ne işe yarar | ⭐ toplam (+bu hafta) | Video |
 |---|---|---|---|---|
-| 1 | [google-gemini/demolab](https://github.com/google-gemini/demolab) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google-gemini--demolab.md) | Agent'ına araştırma ve web tasarımı öğretir. | 9.497 (+560) | henüz yayında değil |
-| 2 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/anthropics--sandbox-runtime.md) | Agent'ın dosya ve ağ erişimini sınırlar. | 8.425 (+435) | henüz yayında değil |
-| 3 | [pydantic/monty](https://github.com/pydantic/monty) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/pydantic--monty.md) | Yapay zekânın yazdığı Python'u çalıştırır. | 9.897 (+118) | henüz yayında değil |
-| 4 | [vllm-project/vllm](https://github.com/vllm-project/vllm) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/vllm-project--vllm.md) | Dil modellerini kendi sunucunda sunar. | 99.543 (+55) | henüz yayında değil |
-| 5 | [golang/go](https://github.com/golang/go) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/golang--go.md) | Basit ve hızlı derlenen programlama dili. | 138.522 (+45) | henüz yayında değil |
-| 6 | [pydantic/pydantic](https://github.com/pydantic/pydantic) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/pydantic--pydantic.md) | Python'da gelen veriyi denetler. | 30.432 (+34) | henüz yayında değil |
-| 7 | [keycloak/keycloak](https://github.com/keycloak/keycloak) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/keycloak--keycloak.md) | Uygulamana hazır giriş sistemi ekler. | 38.730 (+23) | henüz yayında değil |
-| 8 | [apache/kafka](https://github.com/apache/kafka) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/apache--kafka.md) | Uygulamalar arasında olay akışı taşır. | 34.533 (+17) | henüz yayında değil |
-| 9 | [electron/electron](https://github.com/electron/electron) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/electron--electron.md) | Web koduyla masaüstü uygulaması yazdırır. | 124.619 (+17) | henüz yayında değil |
-| 10 | [mlflow/mlflow](https://github.com/mlflow/mlflow) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/mlflow--mlflow.md) | Yapay zekâ uygulamanın her adımını kaydeder. | 30.071 (+14) | henüz yayında değil |
+| 1 | [Ikaleio/dubias](https://github.com/Ikaleio/dubias) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ikaleio--dubias.md) | API'ın arkasındaki modeli tahmin eder. | 8.106 (+2.769) | [bölüm 6:36](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=396s) |
+| 2 | [anomalyco/rune](https://github.com/anomalyco/rune) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/anomalyco--rune.md) | Tek Rust koduyla masaüstü, mobil ve web. | 15.096 (+1.740) | [bölüm 5:55](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=355s) |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/thisnick--agent-wechat.md) | WeChat'i resmî uygulama olmadan açar. | 2.502 (+1.581) | [bölüm 5:13](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=313s) |
+| 4 | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/awslabs--aidlc-workflows.md) | Coding agent'a onay adımlı süreç ekler. | 7.539 (+879) | [bölüm 4:28](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=268s) |
+| 5 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/anthropics--claude-code-action.md) | GitHub'da Claude'a yorumla iş verdirir. | 11.211 (+777) | [bölüm 3:48](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=228s) |
+| 6 | [rust-lang/rust](https://github.com/rust-lang/rust) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/rust-lang--rust.md) | Hızlı, bellek hatalarını derlerken yakalar. | 122.296 (+708) | [bölüm 3:03](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=183s) |
+| 7 | [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/dayuanjiang--pecofence.md) | Windows masaüstünü cam kutulara toplar. | 2.219 (+610) | [bölüm 2:19](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=139s) |
+| 8 | [tailscale/tailscale](https://github.com/tailscale/tailscale) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/tailscale--tailscale.md) | Cihazlarını tek özel ağda birleştirir. | 41.808 (+588) | [bölüm 1:36](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=96s) |
+| 9 | [FxEmbed/FxEmbed](https://github.com/FxEmbed/FxEmbed) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/fxembed--fxembed.md) | X ve Bluesky bağlantısını düzgün önizletir. | 6.765 (+584) | [bölüm 0:54](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=54s) |
+| 10 | [pascalorg/editor](https://github.com/pascalorg/editor) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/pascalorg--editor.md) | Tarayıcıda üç boyutlu bina modeli. | 26.979 (+557) | [bölüm 0:11](https://www.youtube.com/watch?v=6VXiO5Xqcy4&t=11s) |
 
-Yıldız sayıları 25 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 28 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (haftalık liste).
 
 ## Günün Reposu
 
@@ -40,23 +42,23 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
-- [2026-W52-3 — 23–25 Aralık 2026 (Cuma)](2026/W52-3.md) · 10 repo · henüz yayında değil
-- [2026-W52-2 — 21–23 Aralık 2026 (Çarşamba)](2026/W52-2.md) · 10 repo · henüz yayında değil
-- [2026-W52 — 21–27 Aralık 2026](2026/W52.md) · 10 repo · henüz yayında değil
-- [2026-W51-3 — 16–18 Aralık 2026 (Cuma)](2026/W51-3.md) · 10 repo · henüz yayında değil
-- [2026-W51-2 — 14–16 Aralık 2026 (Çarşamba)](2026/W51-2.md) · 10 repo · henüz yayında değil
-- [2026-W51 — 14–20 Aralık 2026](2026/W51.md) · 10 repo · henüz yayında değil
-- [2026-W50-3 — 9–11 Aralık 2026 (Cuma)](2026/W50-3.md) · 10 repo · henüz yayında değil
-- [2026-W50-2 — 7–9 Aralık 2026 (Çarşamba)](2026/W50-2.md) · 10 repo · henüz yayında değil
-- [2026-W50 — 7–13 Aralık 2026](2026/W50.md) · 10 repo · henüz yayında değil
-- [2026-W49-3 — 2–4 Aralık 2026 (Cuma)](2026/W49-3.md) · 10 repo · henüz yayında değil
-- [2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba)](2026/W49-2.md) · 10 repo · henüz yayında değil
-- [2026-W49 — 30 Kasım – 6 Aralık 2026](2026/W49.md) · 10 repo · henüz yayında değil
-- [2026-W48-3 — 25–27 Kasım 2026 (Cuma)](2026/W48-3.md) · 10 repo · henüz yayında değil
-- [2026-W48-2 — 23–25 Kasım 2026 (Çarşamba)](2026/W48-2.md) · 10 repo · henüz yayında değil
-- [2026-W48 — 23–29 Kasım 2026](2026/W48.md) · 10 repo · henüz yayında değil
-- [2026-W47 — 16–22 Kasım 2026](2026/W47.md) · 10 repo · henüz yayında değil
-- [2026-W46 — 9–15 Kasım 2026](2026/W46.md) · 10 repo · henüz yayında değil
+- [2026-W52 — 21–27 Aralık 2026](2026/W52.md) · 10 repo · [video](https://www.youtube.com/watch?v=6VXiO5Xqcy4)
+- [2026-W52-3 — 23–25 Aralık 2026 (Cuma)](2026/W52-3.md) · 10 repo · [video](https://www.youtube.com/watch?v=fX9iKjDZyYU)
+- [2026-W52-2 — 21–23 Aralık 2026 (Çarşamba)](2026/W52-2.md) · 10 repo · [video](https://www.youtube.com/watch?v=LA3G4YNf04A)
+- [2026-W51 — 14–20 Aralık 2026](2026/W51.md) · 10 repo · [video](https://www.youtube.com/watch?v=BwmwCLxhRsc)
+- [2026-W51-3 — 16–18 Aralık 2026 (Cuma)](2026/W51-3.md) · 10 repo · [video](https://www.youtube.com/watch?v=8n7nA_wZIxs)
+- [2026-W51-2 — 14–16 Aralık 2026 (Çarşamba)](2026/W51-2.md) · 10 repo · [video](https://www.youtube.com/watch?v=e1xgP7voLEc)
+- [2026-W50 — 7–13 Aralık 2026](2026/W50.md) · 10 repo · [video](https://www.youtube.com/watch?v=uBaBwABImDU)
+- [2026-W50-3 — 9–11 Aralık 2026 (Cuma)](2026/W50-3.md) · 10 repo · [video](https://www.youtube.com/watch?v=m2JY2KerDI4)
+- [2026-W50-2 — 7–9 Aralık 2026 (Çarşamba)](2026/W50-2.md) · 10 repo · [video](https://www.youtube.com/watch?v=67TdTcGYh8s)
+- [2026-W49 — 30 Kasım – 6 Aralık 2026](2026/W49.md) · 10 repo · [video](https://www.youtube.com/watch?v=Y82whhqAo7k)
+- [2026-W49-3 — 2–4 Aralık 2026 (Cuma)](2026/W49-3.md) · 10 repo · [video](https://www.youtube.com/watch?v=_J1YrJsOimE)
+- [2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba)](2026/W49-2.md) · 10 repo · [video](https://www.youtube.com/watch?v=tqC0qDgWUKs)
+- [2026-W48 — 23–29 Kasım 2026](2026/W48.md) · 10 repo · [video](https://www.youtube.com/watch?v=qD5hwLwbUyM)
+- [2026-W48-3 — 25–27 Kasım 2026 (Cuma)](2026/W48-3.md) · 10 repo · [video](https://www.youtube.com/watch?v=AYiNLSGngiY)
+- [2026-W48-2 — 23–25 Kasım 2026 (Çarşamba)](2026/W48-2.md) · 10 repo · [video](https://www.youtube.com/watch?v=2wDhRoLOWh8)
+- [2026-W47 — 16–22 Kasım 2026](2026/W47.md) · 10 repo · [video](https://www.youtube.com/watch?v=6jXWzYzxfKI)
+- [2026-W46 — 9–15 Kasım 2026](2026/W46.md) · 10 repo · [video](https://www.youtube.com/watch?v=UADSMY2Z4eY)
 - [2026-W45 — 2–8 Kasım 2026](2026/W45.md) · 10 repo · [video](https://www.youtube.com/watch?v=AkiRwaGZDZA)
 - [Günün Reposu arşivi](gunun-reposu/2026-11.md)
 
