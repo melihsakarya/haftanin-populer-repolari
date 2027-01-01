@@ -4,24 +4,24 @@ GitHub'dan ilginç ve işe yarar açık kaynak repolar, Türkçe anlatımla: **P
 Kanal: https://www.youtube.com/channel/UCkYwpnbEPR26FVjvUKIHoDg · 10 repoluk bölümler: https://www.youtube.com/playlist?list=PLANfQt1sLPy4 · Günün Reposu listesi: https://www.youtube.com/playlist?list=PLZOpwgrnayN8 · Instagram (her gün kısa videolar): https://www.instagram.com/haftaninpopulerrepolari/
 Bu depo videolardaki repoların bağlantılı listesidir; bir video yayına girince bağlantısı buraya gelir. Her reponun Türkçe kurulum ve ilk örnek belgesi (satırdaki "kurulum" bağlantısı) https://github.com/cundaai/kurulum deposundadır. Yanlış ya da eksik bir şey görürseniz issue açın.
 
-## Son bölüm — 28–30 Aralık 2026 (Çarşamba)
+## Son bölüm — 30 Aralık – 1 Ocak 2027 (Cuma)
 
-[![Son bölümün videosu](https://i.ytimg.com/vi/Yn4V899kyTY/hqdefault.jpg)](https://www.youtube.com/watch?v=Yn4V899kyTY)
+[![Son bölümün videosu](https://i.ytimg.com/vi/CVk_HqmWe7o/hqdefault.jpg)](https://www.youtube.com/watch?v=CVk_HqmWe7o)
 
-| # | Repo | Ne işe yarar | ⭐ toplam (+Pazartesi'den beri) | Video |
+| # | Repo | Ne işe yarar | ⭐ toplam (+Çarşamba'dan beri) | Video |
 |---|---|---|---|---|
-| 1 | [HeyPuter/everything](https://github.com/HeyPuter/everything) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/heyputer--everything.md) | Office ve Photoshop'a açık kaynak karşılık. | 17.737 (+2.221) | [bölüm 6:25](https://www.youtube.com/watch?v=Yn4V899kyTY&t=385s) |
-| 2 | [NVIDIA/warp](https://github.com/NVIDIA/warp) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/nvidia--warp.md) | Python kodunu ekran kartında çalıştırır. | 8.953 (+910) | [bölüm 5:42](https://www.youtube.com/watch?v=Yn4V899kyTY&t=342s) |
-| 3 | [openai/whisper](https://github.com/openai/whisper) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openai--whisper.md) | Konuşmayı kendi bilgisayarında yazıya döker. | 116.880 (+204) | [bölüm 5:00](https://www.youtube.com/watch?v=Yn4V899kyTY&t=300s) |
-| 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/bytedance--deer-flow.md) | Uzun işleri alt agent'lara bölen harness. | 87.513 (+401) | [bölüm 4:18](https://www.youtube.com/watch?v=Yn4V899kyTY&t=258s) |
-| 5 | [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/harry0703--mangodisk.md) | Diski neyin doldurduğunu harita gibi gösterir. | 8.062 (+155) | [bölüm 3:39](https://www.youtube.com/watch?v=Yn4V899kyTY&t=219s) |
-| 6 | [t8y2/motty](https://github.com/t8y2/motty) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/t8y2--motty.md) | SSH, SFTP ve uzak masaüstü tek pencerede. | 6.022 (+151) | [bölüm 2:59](https://www.youtube.com/watch?v=Yn4V899kyTY&t=179s) |
-| 7 | [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/ethanyoq--pagekin.md) | Uzun roman yazanlara yapay zekâ yardımcısı. | 3.961 (+128) | [bölüm 2:17](https://www.youtube.com/watch?v=Yn4V899kyTY&t=137s) |
-| 8 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/aprilnea--openlogi.md) | Logitech fare ve klavyeni hesapsız ayarlar. | 28.032 (+114) | [bölüm 1:36](https://www.youtube.com/watch?v=Yn4V899kyTY&t=96s) |
-| 9 | [google/langextract](https://github.com/google/langextract) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/google--langextract.md) | Uzun metinden istediğin bilgiyi çıkarır. | 40.118 (+103) | [bölüm 0:53](https://www.youtube.com/watch?v=Yn4V899kyTY&t=53s) |
-| 10 | [zalify/offdesk](https://github.com/zalify/offdesk) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/zalify--offdesk.md) | Agent ekibini kendi bilgisayarında çalıştırır. | 635 (+94) | [bölüm 0:11](https://www.youtube.com/watch?v=Yn4V899kyTY&t=11s) |
+| 1 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/openbmb--minicpm-o.md) | Aynı anda görür, dinler ve konuşur. | 28.084 (+213) | [bölüm 6:14](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=374s) |
+| 2 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/hatchet-dev--hatchet.md) | Arka plan işlerini sıraya koyar. | 8.797 (+35) | [bölüm 5:35](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=335s) |
+| 3 | [jub0t/Concat](https://github.com/jub0t/Concat) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/jub0t--concat.md) | Filigransız, açık kaynak video düzenleyici. | 31.166 (+427) | [bölüm 4:51](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=291s) |
+| 4 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/citrolabs--ego-lite.md) | Agent'ınla aynı tarayıcıyı paylaşırsın. | 30.804 (+161) | [bölüm 4:13](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=253s) |
+| 5 | [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/cloudflare--kitesurf.md) | Chrome olmadan sayfa açan tarayıcı motoru. | 3.381 (+150) | [bölüm 3:34](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=214s) |
+| 6 | [thtbee/nectarlink](https://github.com/thtbee/nectarlink) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/thtbee--nectarlink.md) | Android telefonunu bilgisayara bağlar. | 11.604 (+130) | [bölüm 2:54](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=174s) |
+| 7 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/headroomlabs-ai--headroom.md) | Agent'ının token harcamasını azaltır. | 82.868 (+54) | [bölüm 2:12](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=132s) |
+| 8 | [henrygd/beszel](https://github.com/henrygd/beszel) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/henrygd--beszel.md) | Sunucularını tek panelden izler. | 28.625 (+50) | [bölüm 1:32](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=92s) |
+| 9 | [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/binwiederhier--ntfy.md) | Script'ten telefonuna bildirim gönderir. | 36.581 (+42) | [bölüm 0:52](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=52s) |
+| 10 | [meshery/meshery](https://github.com/meshery/meshery) · [kurulum](https://github.com/cundaai/kurulum/blob/main/repolar/meshery--meshery.md) | Kubernetes altyapısını çizerek kurarsın. | 12.828 (+30) | [bölüm 0:11](https://www.youtube.com/watch?v=CVk_HqmWe7o&t=11s) |
 
-Yıldız sayıları 30 Aralık 2026 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
+Yıldız sayıları 1 Ocak 2027 anlık görüntüsüdür; bugün farklı olabilir. Kaynak: GitHub API, yıldız artışı github.com/trending (günlük listelerin toplamı).
 
 ## Günün Reposu
 
@@ -42,7 +42,7 @@ Pilot seri (11 Kas 2026 – 20 Kas 2026), her gün 12:30 İstanbul'da bir video.
 
 ## Bölüm arşivi
 
-- [2026-W53-3 — 30 Aralık – 1 Ocak 2027 (Cuma)](2026/W53-3.md) · 10 repo · yakında — 1 Oca 12:30
+- [2026-W53-3 — 30 Aralık – 1 Ocak 2027 (Cuma)](2026/W53-3.md) · 10 repo · [video](https://www.youtube.com/watch?v=CVk_HqmWe7o)
 - [2026-W53-2 — 28–30 Aralık 2026 (Çarşamba)](2026/W53-2.md) · 10 repo · [video](https://www.youtube.com/watch?v=Yn4V899kyTY)
 - [2026-W52 — 21–27 Aralık 2026](2026/W52.md) · 10 repo · [video](https://www.youtube.com/watch?v=6VXiO5Xqcy4)
 - [2026-W52-3 — 23–25 Aralık 2026 (Cuma)](2026/W52-3.md) · 10 repo · [video](https://www.youtube.com/watch?v=fX9iKjDZyYU)
